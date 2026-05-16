@@ -1,0 +1,7 @@
+# Dino Bot — Dependencias Python
+# Instalar con: pip install -r requirements.txt
+
+opencv-python>=4.8.0
+mss>=9.0.1
+numpy>=1.24.0
+pynput>=1.7.6

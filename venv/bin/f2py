@@ -1,0 +1,8 @@
+#!/bin/sh
+'''exec' "/Users/axelyeray/Library/Application Support/Claude/local-agent-mode-sessions/c38784b4-0e7d-4c5f-92a8-6dd843a68b2c/fc5cef43-8841-4f5a-a81f-f0b7430b0437/local_9461d489-5106-47ff-a9b8-1cb3c7d9115f/outputs/dino_bot/venv/bin/python3" "$0" "$@"
+' '''
+import sys
+from numpy.f2py.f2py2e import main
+if __name__ == '__main__':
+    sys.argv[0] = sys.argv[0].removesuffix('.exe')
+    sys.exit(main())
